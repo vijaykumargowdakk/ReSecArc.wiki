@@ -1,0 +1,2 @@
+Welcome to the conduitot wiki!
+Browser-based designer for OT/ICS network architectures: Purdue levels, IEC 62443 zones, industrial protocol flows, firewall rules, security checks and MITRE ATT&CK for ICS attack paths. No server, works offline.
